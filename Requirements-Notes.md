@@ -11,7 +11,7 @@ Requirements are structured in the format of a condition, a subject, an action, 
 ## Characteristics of individual requirements
 The characteristics that are listed, starting with necessary, appropriate, unambiguous, and complete (IEEE 12). The next set of characteristics are singular, feasible, verifiable, correct, and conforming (IEEE 12-13).
 ## Requirements language criteria
-The language should not be ambiguous, so avoid using terms that are too vague or general, allowing multiple interpretations (IEEE 14).
+The language should not be ambiguous, so avoid using terms that are too vague or general, which may lead to multiple interpretations (IEEE 14).
 ## Requirements attributes
 The attributes help define what kind of requirements are being dealt with (IEEE 14). Examples of requirements attributes includes identification, version number, owner, stakeholder priority, risk, rationale, difficulty, and type (IEEE 14-15).  
 # Sample Requirement Statement
