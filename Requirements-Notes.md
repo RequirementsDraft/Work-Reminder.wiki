@@ -7,7 +7,7 @@ A process requirement is a constraint on the development of the software.
 A functional requirement is the behavior, or the function that the software is to execute.
 A nonfunctional requirement is the constraint on the behavior or function of the software.
 ## Requirements Construct
-Requirements are structured in the format of a condition, a subject, an action,  an object, and a constraint of action. Conditions is to make the requirement measurable, while constraints on the action is to ensure the software fits in the environment.
+Requirements are structured in the format of a condition, a subject, an action,  an object, and a constraint of action. Conditions is to make the requirement measurable, while constraints on the action is to ensure the software fits in its environment.
 ## Characteristics of individual requirements
 ## Requirements language criteria
 ## Requirements attributes
