@@ -1,2 +1,4 @@
-# Fidelity Wireframes
+# Fidelity of Wireframes
+Low fidelity wireframes like sketches are useful for brainstorming, which various ideas get drawn out. Medium fidelity wireframes takes the generated ideas, then reduces them down to the essential ones. The last level, high fidelity wireframes contains the crucial aspects into the design and the usability of it.
 # Process of Creating Wireframe
+The wireframe created started with the home page in mind, where it lays out the instructor's information. The menu on the left hand part of the screen expands, and shows items such as courses, academic resources, and CV. Each course on the courses page has a drop down menu with the overview, syllabus, an assignments. And the overview page is one page that expands based on the amount of information stored. If the user wants to return back to the home page, they click the top left corner that has the house icon.
