@@ -15,6 +15,10 @@ The language should not be ambiguous, so avoid using terms that are too vague or
 ## Requirements attributes
 The attributes help define what kind of requirements are being dealt with (IEEE 14). Examples of requirements attributes includes identification, version number, owner, stakeholder priority, risk, rationale, difficulty, and type (IEEE 14-15).  
 # Sample Requirement Statement
+For customers having trouble with shopping, the website shall place a help icon which contacts customer service once clicked, at the bottom right corner of the screen.
 ## Characteristics of this individual requirement
+The requirement is both unambiguous and comprehensible as it only has one function, to contact customer service when clicked.  
 ## Requirements language criteria
+It meets all of the criteria since it lacks the general and vague terms, while not using words that lead to different interpretations. The requirement also does not have subjective language, or use phrases like "better than".
 ## Requirements attributes
+For the identification, 
