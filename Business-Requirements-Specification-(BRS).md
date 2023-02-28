@@ -26,5 +26,6 @@
 ## 6.3 Preliminary support concept
 ## 6.4 Preliminary retirement concept
 # 7. Project Constraints
+Performance indicators (ease of use, click-through rate)
 # 8. Appendix
 ## 8.1 Acronyms and abbreviations
