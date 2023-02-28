@@ -1,31 +1,19 @@
-# 1. Introduction
-## 1.1 Business purpose
-## 1.2 Business scope
-## 1.3 Business overview
-## 1.4 Definitions
-## 1.5 Major stakeholders
-# 2. References
-# 3. Business management requirements
-## 3.1 Business environment
-## 3.2 Mission, goals, and objectives
-## 3.3 Business model
-## 3.4 Information environment 
-# 4. Business operational requirements
-## 4.1 Business processes
-## 4.2 Business operational policies and rules
-## 4.3 Business operational constraints
-## 4.4 Business operational modes
-## 4.5 Business operational quality
-## 4.6 Business structure
-# 5. Preliminary operational concept of proposed system
-## 5.1 Preliminary operational concept 
-## 5.2 Preliminary operational scenarios
-# 6. Other preliminary life-cycle concepts
-## 6.1 Preliminary acquisition concept
-## 6.2 Preliminary deployment concept
-## 6.3 Preliminary support concept
-## 6.4 Preliminary retirement concept
-# 7. Project Constraints
-Performance indicators (ease of use, click-through rate)
-# 8. Appendix
-## 8.1 Acronyms and abbreviations
+9.2.1     Identification
+Include the following identification matter:
+a) title; and
+b) revision notice.
+The title and a revision notice uniquely identify the document. Revision information may include the project name, version number of the document, date of release, approved signature, a list of sub-clauses that have been changed in the current version of the document and a list of version numbers and dates of release of all previous versions of the document.
+9.2.2 Front matter
+Include the following front matter:
+a) a table of contents;
+b) a list of figures; and
+c) a list of tables.
+9.2.3     Definitions
+Provide definitions for any words or phrases that have special meaning beyond normal dictionary definitions.
+9.2.4 References
+Include the following information regarding references:
+a) provide a complete list of all documents referenced elsewhere;
+b) identify each document by title, report number (if applicable), date and publishing organization; and
+c) specify the sources from which the references can be obtained.
+9.2.5     Acronyms and abbreviations
+Spell out or define all acronyms and abbreviations used in the documents.
