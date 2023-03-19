@@ -10,7 +10,7 @@
   * Florida Gulf Coast University (FGCU) faculty
     * They want to visit the site to see the quality of Greenwell's work as an instructor.
   * Future employers & sponsors
-    * 
+    * They want to able to see the product owner's website to find their portfolio, which includes research and the curriculum vitae (CV).
 ## User Characteristics
 ## Elicitation Plan
 ### Questions
