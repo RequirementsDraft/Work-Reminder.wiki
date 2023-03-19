@@ -14,7 +14,9 @@ Hidden or unknown requirements might also come out to light.
 
 ## Identifying Stakeholders
 1.** List the stakeholders**
+
 2. **Collect information on stakeholders:** Interest ,Influence ,involvement, and Impact
+
 3.** Classify Them**
 
 ## Sources
