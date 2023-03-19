@@ -32,3 +32,4 @@
 ### Prototypes
 The prototype or mockup can be made with draw.io to simplify the process. It will elicit requirements by having the features drawn out in detail, such as moving from page to page of a course. If time allows it, using Visual Studio to mimic the features can help the sponsor to visualize how the website should function with them.
 ### User stories
+The user stories shall be created from the user's perspective, meaning from the perspective of a student, faculty member, and employer/sponsor. They shall be made in a way that each measurable characteristic is accounted for.
