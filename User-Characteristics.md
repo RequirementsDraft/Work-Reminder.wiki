@@ -16,7 +16,7 @@
 * Targeted audience
 * Mainly consists of undergraduates
 * Some individuals have limited vision, including blindness and colorblindness
-* They are pursuing engineering degrees
+* Pursuing engineering degrees
 * Attending or planning to attend one of the courses on the site
 ### FGCU faculty
 * Consists of mainly those from the U.A. Whitaker College of Engineering
