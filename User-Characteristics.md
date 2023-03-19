@@ -1,6 +1,6 @@
 ## Stakeholders
 * Product Owner
- * G
+  * G
 * Users
 ## User Characteristics
 ## Elicitation Plan
