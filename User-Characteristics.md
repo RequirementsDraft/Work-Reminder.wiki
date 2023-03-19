@@ -1,9 +1,9 @@
 ## Stakeholders
-* Product Owner
+###  Product Owner
   * J. Greenwell
     * The professor who wants to create a centralized location for the student body can use, for providing information, and for general discussions on 
       technology.
-* Users
+###  Users
   * Students
     * They want a place that gives the information needed for present and future assignments for their course, as well as additional resources to 
       become more knowledgeable in said course.
@@ -29,3 +29,4 @@
 3. What is the most important to you about the product?
 4. How would you judge whether the product is finished?
 5. Is there anything else we should be asking you?
+### 
