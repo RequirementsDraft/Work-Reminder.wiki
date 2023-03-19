@@ -13,11 +13,11 @@ Hidden or unknown requirements might also come out to light.
 * **External Stakeholders** are individuals who are not part of the organization. This can include vendors, users, suppliers, and investors.
 
 ## Identifying Stakeholders
-1.** List the stakeholders**
+1. ** List the stakeholders**
 
-2. **Collect information on stakeholders:** Interest ,Influence ,involvement, and Impact
+2. ** Collect information on stakeholders:** Interest ,Influence ,involvement, and Impact
 
-3.** Classify Them**
+3. **  Classify Them**
 
 ## Sources
 * **Improved Productivity:** Minimal bumps on path allow for thing to go smoothly and for work to be done at an efficient rate.
