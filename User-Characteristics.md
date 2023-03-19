@@ -30,5 +30,5 @@
 4. How would you judge whether the product is finished?
 5. Is there anything else we should be asking you?
 ### Prototypes
-The prototype or mockup can be made with draw.io to simplify the process. It will elicit requirements by having the features drawn out in detail, such as moving from page to page of a course. If time allows it, using Visual Studio to mimic the features can help the sponsor to visualize how the website should function.
+The prototype or mockup can be made with draw.io to simplify the process. It will elicit requirements by having the features drawn out in detail, such as moving from page to page of a course. If time allows it, using Visual Studio to mimic the features can help the sponsor to visualize how the website should function with them.
 ### User stories
