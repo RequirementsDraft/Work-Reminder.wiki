@@ -1,7 +1,14 @@
 ## Stakeholders
 * Product Owner
-  * G
+  * J. Greenwell
+    * The professor who wants to create a centralized location for the student body can use, for providing information, and for general discussions of 
+      technology
 * Users
+  * Students
+    * They want a place that contains the information needed for current and future assignments, as well as additional resources to use.
+  * Florida Gulf Coast University (FGCU) faculty
+  * Future employers
+  * Sponsors
 ## User Characteristics
 ## Elicitation Plan
 ### Questions
