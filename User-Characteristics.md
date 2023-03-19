@@ -1,7 +1,7 @@
 ## Stakeholders
 * Product Owner
   * J. Greenwell
-    * The professor who wants to create a centralized location for the student body can use, for providing information, and for general discussions of 
+    * The professor who wants to create a centralized location for the student body can use, for providing information, and for general discussions on 
       technology.
 * Users
   * Students
@@ -12,6 +12,11 @@
   * Future employers & sponsors
     * They want to able to see the product owner's website to find their portfolio, which includes research and the curriculum vitae (CV).
 ## User Characteristics
+### Students
+* Targeted audience
+* Mainly consists of undergraduates
+* Some individuals have limited vision, including blindness or colorblindness
+* They are pursuing engineering degrees
 ## Elicitation Plan
 ### Questions
 1. What problem are you trying to solve?
