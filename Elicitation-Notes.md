@@ -1,4 +1,4 @@
 ## General Techniques
 ## Examples of Stakeholders
-## Identifying stakeholders
+## Identifying Stakeholders
 ## Sources
