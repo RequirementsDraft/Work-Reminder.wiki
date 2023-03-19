@@ -8,7 +8,7 @@ Hidden or unknown requirements might also come out to light.
 
 
 ## Examples of Stakeholders
- * **Internal Stakeholders** are from your organization. This could include managers, executives, and team members. * **External Stakeholders ** are individuals who are not part of the organization. This can include vendors, users, suppliers, and investors.
+ * **Internal Stakeholders** are from your organization. This could include managers, executives, and team members. * *** **External Stakeholders **** are individuals who are not part of the organization. This can include vendors, users, suppliers, and investors.
 
 ## Identifying Stakeholders
 
