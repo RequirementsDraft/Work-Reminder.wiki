@@ -2,13 +2,15 @@
 * Product Owner
   * J. Greenwell
     * The professor who wants to create a centralized location for the student body can use, for providing information, and for general discussions of 
-      technology
+      technology.
 * Users
   * Students
-    * They want a place that contains the information needed for current and future assignments, as well as additional resources to use.
+    * They want a place that gives the information needed for present and future assignments for their course, as well as additional resources to 
+      become more knowledgeable in said course.
   * Florida Gulf Coast University (FGCU) faculty
-  * Future employers
-  * Sponsors
+    * They want to visit the site to see the quality of Greenwell's work as an instructor.
+  * Future employers & sponsors
+    * 
 ## User Characteristics
 ## Elicitation Plan
 ### Questions
