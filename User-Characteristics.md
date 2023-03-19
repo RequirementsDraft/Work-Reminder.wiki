@@ -15,8 +15,13 @@
 ### Students
 * Targeted audience
 * Mainly consists of undergraduates
-* Some individuals have limited vision, including blindness or colorblindness
+* Some individuals have limited vision, including blindness and colorblindness
 * They are pursuing engineering degrees
+* Attending or planning to attend one of the courses on the site
+### FGCU faculty
+* Consists of mainly those from the U.A. Whitaker College of Engineering
+### Future employers & sponsors
+* Businesses and organizations that value skills in the engineering field
 ## Elicitation Plan
 ### Questions
 1. What problem are you trying to solve?
