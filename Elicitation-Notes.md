@@ -1,9 +1,8 @@
 ## General Techniques
-**Interviews**
-Interviews entail requirements from stake holders.
+* **Interviews** entail requirements from stake holders.
 They build trust between the parties and allow for discussion of ideas, risk and necessary adaptions.
 Hidden or unknown requirements might also come out to light.
-#Survey
+* **Surveys**
 
 
 ## Examples of Stakeholders
