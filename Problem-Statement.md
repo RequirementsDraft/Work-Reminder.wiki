@@ -10,4 +10,4 @@ Students want a place to find the coursework for the instructor J. Greenwell's c
 # Assumptions
 * Struggled in searching for school-related material
 * Not able to find additional resources
-* Wants to see the expected assignments in chronological order
+* Wants to see the future assignments in chronological order
